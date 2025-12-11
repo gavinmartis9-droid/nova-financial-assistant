@@ -1,0 +1,54 @@
+/* nova/frontend/src/index.css */
+
+/* --- High-Contrast, Minimalist Palette (YouLearn.ai Style) --- */
+
+/* 1. Global Reset and Font Application */
+:root {
+  /* Clean, modern, professional sans-serif font stack */
+  font-family: 'Inter', 'Arial', sans-serif; 
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light; 
+  color: #1A1A1A; /* Very Dark Text for High Contrast */
+  background-color: #FFFFFF; /* Pure White Background */
+  box-sizing: border-box;
+
+  /* Primary Accent Color (Black/Dark Gray) */
+  --primary-color: #1A1A1A; 
+  /* Secondary Accent Color (Soft Green/Teal for the Upgrade Button look) */
+  --accent-color: #5CB85C; /* A soft, successful green */
+  --secondary-bg: #F9FAFB; /* Very light gray for background elements */
+  --border-color: #EFEFEF; /* Light gray for borders/dividers */
+}
+
+/* 2. Heading Reset */
+h1, h2, h3, h4 {
+    font-family: inherit;
+    line-height: 1.2;
+    color: var(--primary-color); 
+    font-weight: 700;
+}
+
+/* Basic utility styles */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+a {
+  text-decoration: inherit;
+  color: var(--primary-color);
+}
+/* Ensure all inputs and buttons have the soft rounded look */
+input, select, button {
+    border-radius: 12px;
+    font-family: inherit;
+}
+
+/* Base styles for the rounded, clean card look */
+.card-style {
+    background-color: #FFFFFF;
+    border-radius: 20px; /* Highly rounded corners for a modern feel */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04); /* Very light, soft shadow */
+    border: 1px solid var(--border-color);
+}
